@@ -41,6 +41,11 @@ header ul {
   list-style: none;
 }
 
+header a {
+  text-decoration: none;
+  color: var(--cor-marrom-escuro);
+}
+
 .botao {
   display: inline-block;
   background: var(--cor-terracota);
@@ -64,6 +69,15 @@ button:focus-visible {
 .hero h1 {
   font-size: 1.8rem;
   margin-bottom: 1rem;
+  line-height: 2.3rem;
+}
+
+.hero p {
+  margin-bottom: 1.5rem;
+}
+
+.hero-texto {
+  margin-bottom: 1.5rem;
 }
 
 section {
