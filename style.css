@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cor-marrom-escuro: #2b1d14;
+  --cor-marrom: #3a2418;
+  --cor-marrom-claro: #5a3a22;
+  --cor-bege: #f6eedf;
+  --cor-terracota: #b5482a;
+  --cor-azul: #6fa8d6;
+  --cor-amarelo: #e3a72f;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: var(--cor-marrom-escuro);
+  background: var(--cor-bege);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+header ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.botao {
+  display: inline-block;
+  background: var(--cor-terracota);
+  color: var(--cor-bege);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--cor-azul);
+  outline-offset: 3px;
+}
+
+.hero {
+  padding: 2rem 1rem;
+}
+
+.hero h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
