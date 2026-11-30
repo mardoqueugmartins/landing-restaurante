@@ -68,6 +68,8 @@ button:focus-visible {
 
 section {
   padding: 3rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
 section h2 {
@@ -113,5 +115,61 @@ section h2 {
 
 figcaption {
   margin-top: 1rem;
+  font-weight: 600;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  text-align: left;
+  border-bottom: 1px solid var(--cor-marrom-claro);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 500px;
+}
+
+input,
+textarea {
+  padding: 0.75rem;
+  border: 1px solid var(--cor-marrom-claro);
+  border-radius: 8px;
+  font: inherit;
+}
+
+form button {
+  background: var(--cor-terracota);
+  color: var(--cor-bege);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background: var(--cor-marrom-escuro);
+  color: var(--cor-bege);
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.whatsapp {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  background: #1a7f3c;
+  color: #fff;
+  padding: 0.75rem 1.25rem;
+  border-radius: 999px;
+  text-decoration: none;
   font-weight: 600;
 }
