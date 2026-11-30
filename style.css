@@ -173,3 +173,16 @@ footer {
   text-decoration: none;
   font-weight: 600;
 }
+
+@media (min-width: 768px) {
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+}
